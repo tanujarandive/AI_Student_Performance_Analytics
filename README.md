@@ -35,3 +35,7 @@ Developer
 Tanuja Randive
 
 B.Sc. Computer Science Student
+
+## Dashboard Preview
+
+![AI Student Performance Analytics Dashboard](dashboard.png)
